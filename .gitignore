@@ -1,0 +1,16 @@
+﻿# Build output
+*.exe
+*.o
+*.obj
+library_system
+
+# Runtime data
+data/
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OS
+Thumbs.db
+.DS_Store
